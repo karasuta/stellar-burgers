@@ -1,3 +1,24 @@
+# Stellar Burgers 🍔
+
+**Космическая бургерная**: SPA с конструктором бургеров, лентой заказов и личным кабинетом.  
+Учебный проект Яндекс Практикума.
+
+![Интерфейс конструктора бургеров и ленты заказов в Stellar Burgers](./preview.png)
+
+## Стек технологий
+
+- **React** + **React Router DOM** — интерфейс и клиентская маршрутизация.
+- **Redux Toolkit** (`createSlice`, `thunks`) — управление состоянием и асинхронными запросами.
+- **TypeScript** — строгая типизация.
+- **Jest** — юнит-тесты редьюсеров и асинхронных thunks.
+- **Playwright** — интеграционные тесты.
+
+## Демо 
+
+Посмотреть проект в работе можно по ссылке:  
+👉 [stellar-burgers.netlify.app](https://stellar-burgers-karasuta.netlify.app)
+
+
 # Проектная работа 11-го спринта
 
 [Макет](<https://www.figma.com/file/vIywAvqfkOIRWGOkfOnReY/React-Fullstack_-Проектные-задачи-(3-месяца)_external_link?type=design&node-id=0-1&mode=design>)
